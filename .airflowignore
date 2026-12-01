@@ -5,3 +5,5 @@ data/
 docs/
 airflow_logs/
 run_pipeline.py
+.venv/
+.git/

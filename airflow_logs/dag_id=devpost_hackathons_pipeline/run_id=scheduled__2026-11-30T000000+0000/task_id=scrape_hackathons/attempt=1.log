@@ -1,0 +1,31 @@
+[2026-12-01T17:06:03.604+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-01T17:06:03.617+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: devpost_hackathons_pipeline.scrape_hackathons scheduled__2026-11-30T00:00:00+00:00 [queued]>
+[2026-12-01T17:06:03.626+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: devpost_hackathons_pipeline.scrape_hackathons scheduled__2026-11-30T00:00:00+00:00 [queued]>
+[2026-12-01T17:06:03.628+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 3
+[2026-12-01T17:06:03.645+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): scrape_hackathons> on 2026-11-30 00:00:00+00:00
+[2026-12-01T17:06:03.655+0000] {standard_task_runner.py:72} INFO - Started process 158 to run task
+[2026-12-01T17:06:03.662+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'devpost_hackathons_pipeline', 'scrape_hackathons', 'scheduled__2026-11-30T00:00:00+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/airflow_dag.py', '--cfg-path', '/tmp/tmp_mh9q23j']
+[2026-12-01T17:06:03.668+0000] {standard_task_runner.py:105} INFO - Job 3: Subtask scrape_hackathons
+[2026-12-01T17:06:03.726+0000] {task_command.py:467} INFO - Running <TaskInstance: devpost_hackathons_pipeline.scrape_hackathons scheduled__2026-11-30T00:00:00+00:00 [running]> on host 2b35d637f4f5
+[2026-12-01T17:06:03.814+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='team_devpost' AIRFLOW_CTX_DAG_ID='devpost_hackathons_pipeline' AIRFLOW_CTX_TASK_ID='scrape_hackathons' AIRFLOW_CTX_EXECUTION_DATE='2026-11-30T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-11-30T00:00:00+00:00'
+[2026-12-01T17:06:03.817+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-12-01T17:06:04.024+0000] {airflow_dag.py:33} INFO - === STEP 1/4: SCRAPING devpost.com/hackathons (run scheduled__2026-11-30T00:00:00+00:00) ===
+[2026-12-01T17:06:04.027+0000] {scraper.py:201} INFO - Starting browser (headless=True), target=320 cards
+[2026-12-01T17:06:05.495+0000] {scraper.py:215} INFO - Opening https://devpost.com/hackathons
+[2026-12-01T17:06:22.701+0000] {scraper.py:252} INFO - Scroll 5: 45 cards on page
+[2026-12-01T17:06:32.485+0000] {scraper.py:252} INFO - Scroll 10: 90 cards on page
+[2026-12-01T17:06:42.317+0000] {scraper.py:252} INFO - Scroll 15: 135 cards on page
+[2026-12-01T17:06:52.259+0000] {scraper.py:252} INFO - Scroll 20: 180 cards on page
+[2026-12-01T17:07:02.300+0000] {scraper.py:252} INFO - Scroll 25: 225 cards on page
+[2026-12-01T17:07:12.315+0000] {scraper.py:252} INFO - Scroll 30: 270 cards on page
+[2026-12-01T17:07:22.273+0000] {scraper.py:252} INFO - Scroll 35: 315 cards on page
+[2026-12-01T17:07:23.002+0000] {scraper.py:232} INFO - Target reached: 324 cards
+[2026-12-01T17:07:23.109+0000] {scraper.py:257} INFO - DOM cards extracted: 324 | API items captured: 324
+[2026-12-01T17:07:23.232+0000] {scraper.py:274} INFO - Records from DOM: 324, extra from API pages: 0
+[2026-12-01T17:07:23.264+0000] {scraper.py:292} INFO - Saved 324 raw records to /opt/airflow/project/data/raw_hackathons.json
+[2026-12-01T17:07:23.266+0000] {python.py:240} INFO - Done. Returned value was: /opt/airflow/project/data/raw_hackathons.json
+[2026-12-01T17:07:23.286+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-12-01T17:07:23.289+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=devpost_hackathons_pipeline, task_id=scrape_hackathons, run_id=scheduled__2026-11-30T00:00:00+00:00, execution_date=20261130T000000, start_date=20261201T170603, end_date=20261201T170723
+[2026-12-01T17:07:23.335+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-01T17:07:23.363+0000] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-01T17:07:23.369+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

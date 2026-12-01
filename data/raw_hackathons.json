@@ -1,6 +1,6 @@
 {
   "source_url": "https://devpost.com/hackathons",
-  "scraped_at": "2026-12-01T16:07:41+00:00",
+  "scraped_at": "2026-12-01T17:07:23+00:00",
   "extraction_method": "dom",
   "record_count": 324,
   "records": [
@@ -9,7 +9,7 @@
       "url": "https://kiroween.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Kiro",
       "prize": "$100,000",
-      "participants": "22343",
+      "participants": "22402",
       "submission_period": "Oct 30 - Dec 04, 2026",
       "time_left": "3 days left",
       "location": "Online",
@@ -20,14 +20,14 @@
       ],
       "tile_classes": "hackathon-tile clearfix open mb-5",
       "devpost_id": 31667,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 15
     },
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
       "url": "https://codegeist2026.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Atlassian",
       "prize": "$120,000",
-      "participants": "6665",
+      "participants": "6676",
       "submission_period": "Oct 27 - Dec 22, 2026",
       "time_left": "21 days left",
       "location": "Online",
@@ -45,7 +45,7 @@
       "url": "https://redditgameofday2026.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "reddit",
       "prize": "$35,000",
-      "participants": "3655",
+      "participants": "3666",
       "submission_period": "Nov 11 - Dec 08, 2026",
       "time_left": "7 days left",
       "location": "Online",
@@ -55,14 +55,14 @@
       ],
       "tile_classes": "hackathon-tile clearfix open  featured mb-5",
       "devpost_id": 31644,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 5
     },
     {
       "title": "QNX Global Hackathon",
       "url": "https://qnx.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "QNX",
       "prize": "$50,000",
-      "participants": "3116",
+      "participants": "3129",
       "submission_period": "Nov 02 - Dec 15, 2026",
       "time_left": "14 days left",
       "location": "Online",
@@ -73,14 +73,14 @@
       ],
       "tile_classes": "hackathon-tile clearfix open  featured mb-5",
       "devpost_id": 31083,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 14
     },
     {
       "title": "Deck the Pixels",
       "url": "https://deckthepixels.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Google",
       "prize": "$25,000",
-      "participants": "2913",
+      "participants": "2922",
       "submission_period": "Nov 10 - Dec 07, 2026",
       "time_left": "6 days left",
       "location": "Online",
@@ -98,7 +98,7 @@
       "url": "https://cognizant-agenticweb.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Cognizant",
       "prize": "$10,000",
-      "participants": "2839",
+      "participants": "2850",
       "submission_period": "Nov 11, 2026 - Jan 11, 2027",
       "time_left": "about 1 month left",
       "location": "Online",
@@ -116,7 +116,7 @@
       "url": "https://cloud9.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Cloud9",
       "prize": "$25,000",
-      "participants": "1732",
+      "participants": "1738",
       "submission_period": "Nov 17, 2026 - Jan 12, 2027",
       "time_left": "about 1 month left",
       "location": "Online",
@@ -134,9 +134,9 @@
       "url": "https://arbiter-hacks-v1.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Arbiter",
       "prize": "$7,800",
-      "participants": "1691",
+      "participants": "1694",
       "submission_period": "Oct 20 - Dec 21, 2026",
-      "time_left": "20 days left",
+      "time_left": "19 days left",
       "location": "Online",
       "themes": [
         "Beginner Friendly",
@@ -151,8 +151,8 @@
       "title": "Relate by Neo4j Hackathon",
       "url": "https://relate.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Neo4j",
-      "prize": "$0",
-      "participants": "1129",
+      "prize": "3",
+      "participants": "1135",
       "submission_period": "Nov 11 - Dec 11, 2026",
       "time_left": "10 days left",
       "location": "Online",
@@ -163,14 +163,14 @@
       ],
       "tile_classes": "hackathon-tile clearfix open mb-5",
       "devpost_id": 32024,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 0
     },
     {
       "title": "Learn AR with SPECS",
       "url": "https://learn-specs.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Devpost",
       "prize": "$2,500",
-      "participants": "754",
+      "participants": "755",
       "submission_period": "Nov 10 - Dec 07, 2026",
       "time_left": "6 days left",
       "location": "Online",
@@ -206,7 +206,7 @@
       "url": "https://code-for-humanity.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "nill",
       "prize": "5",
-      "participants": "1072",
+      "participants": "1073",
       "submission_period": "Jul 16, 2026 - Jan 15, 2027",
       "time_left": "about 1 month left",
       "location": "Online",
@@ -224,7 +224,7 @@
       "url": "https://slayy-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "cite & slayy",
       "prize": "$4,500",
-      "participants": "994",
+      "participants": "995",
       "submission_period": "Nov 07 - Dec 07, 2026",
       "time_left": "6 days left",
       "location": "Online",
@@ -242,7 +242,7 @@
       "url": "https://pico-space-program.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "XR Bootcamp",
       "prize": "$50,000",
-      "participants": "560",
+      "participants": "561",
       "submission_period": "Nov 18, 2026 - Feb 01, 2027",
       "time_left": "2 months left",
       "location": "Online",
@@ -260,7 +260,7 @@
       "url": "https://genhacks-open.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Shail & Sharaf",
       "prize": "$CAD 1,050",
-      "participants": "950",
+      "participants": "954",
       "submission_period": "Nov 01 - Dec 26, 2026",
       "time_left": "25 days left",
       "location": "Online",
@@ -277,8 +277,8 @@
       "title": "Build Your First AI App",
       "url": "https://build-your-first-ai-app.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Yasir Insights",
-      "prize": "1",
-      "participants": "929",
+      "prize": "$0",
+      "participants": "930",
       "submission_period": "Oct 27 - Dec 09, 2026",
       "time_left": "8 days left",
       "location": "Online",
@@ -289,14 +289,14 @@
       ],
       "tile_classes": "hackathon-tile clearfix open mb-5",
       "devpost_id": 31907,
-      "cash_prizes_count": 0
+      "cash_prizes_count": 1
     },
     {
       "title": "LaunchPad Hacks (580k In Prizes!)",
       "url": "https://launchpad-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Hack4TodayOrg",
       "prize": "$300",
-      "participants": "830",
+      "participants": "831",
       "submission_period": "Oct 16 - Dec 04, 2026",
       "time_left": "3 days left",
       "location": "Online",
@@ -348,7 +348,7 @@
       "title": "Syntax Summit",
       "url": "https://syntax-summit.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Student Organization",
-      "prize": "$0",
+      "prize": "6",
       "participants": "478",
       "submission_period": "Jul 18, 2026 - Jan 14, 2027",
       "time_left": "about 1 month left",
@@ -360,16 +360,16 @@
       ],
       "tile_classes": "hackathon-tile clearfix open mb-5",
       "devpost_id": 30764,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 0
     },
     {
       "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
       "url": "https://ai-for-medicine.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Open Health AI Collective",
       "prize": "6",
-      "participants": "448",
+      "participants": "450",
       "submission_period": "Nov 04 - Dec 04, 2026",
-      "time_left": "4 days left",
+      "time_left": "3 days left",
       "location": "Online",
       "themes": [
         "Beginner Friendly",
@@ -385,7 +385,7 @@
       "url": "https://kaya-ai-grand-challenge.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Kaya AI",
       "prize": "$3,000",
-      "participants": "440",
+      "participants": "445",
       "submission_period": "Nov 29 - Dec 06, 2026",
       "time_left": "5 days left",
       "location": "Mumbai",
@@ -403,7 +403,7 @@
       "url": "https://innovart2027.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Binnovative",
       "prize": "14",
-      "participants": "408",
+      "participants": "409",
       "submission_period": "Aug 23, 2026 - Jan 02, 2027",
       "time_left": "about 1 month left",
       "location": "Online",
@@ -420,10 +420,10 @@
       "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
       "url": "https://ml-build-challenge-4.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "ML Empowerment Foundation",
-      "prize": "3",
-      "participants": "402",
+      "prize": "$0",
+      "participants": "403",
       "submission_period": "Nov 01 - Dec 02, 2026",
-      "time_left": "about 16 hours left",
+      "time_left": "about 15 hours left",
       "location": "Online",
       "themes": [
         "Beginner Friendly",
@@ -432,16 +432,16 @@
       ],
       "tile_classes": "hackathon-tile clearfix open mb-5",
       "devpost_id": 31960,
-      "cash_prizes_count": 0
+      "cash_prizes_count": 1
     },
     {
       "title": "Code for Change",
       "url": "https://code-for-change-global.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "HackathonForEveryone",
       "prize": "$200",
-      "participants": "397",
+      "participants": "399",
       "submission_period": "Nov 05 - Dec 01, 2026",
-      "time_left": "about 9 hours left",
+      "time_left": "about 8 hours left",
       "location": "Online",
       "themes": [
         "Beginner Friendly",
@@ -475,7 +475,7 @@
       "url": "https://ai-openbuild.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "AI OpenBuild",
       "prize": "$150",
-      "participants": "357",
+      "participants": "358",
       "submission_period": "Nov 05 - Dec 10, 2026",
       "time_left": "10 days left",
       "location": "Online",
@@ -493,7 +493,7 @@
       "url": "https://silicon-valley-buildathon.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Silicon Hacks Team",
       "prize": "$500",
-      "participants": "339",
+      "participants": "340",
       "submission_period": "Nov 08 - Dec 15, 2026",
       "time_left": "15 days left",
       "location": "Online",
@@ -544,8 +544,8 @@
       "title": "InnovateHER Hackathon: Girls Who Code",
       "url": "https://hackathon-girls-who-code.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Girls Who Code",
-      "prize": "$0",
-      "participants": "261",
+      "prize": "5",
+      "participants": "262",
       "submission_period": "Nov 10 - Dec 13, 2026",
       "time_left": "12 days left",
       "location": "Online",
@@ -556,14 +556,14 @@
       ],
       "tile_classes": "hackathon-tile clearfix open mb-5",
       "devpost_id": 32072,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 0
     },
     {
       "title": "Teens in AI Global Challenge 2027",
       "url": "https://teens-in-ai.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Teens in AI",
-      "prize": "$0",
-      "participants": "226",
+      "prize": "10",
+      "participants": "230",
       "submission_period": "Nov 15, 2026 - Feb 15, 2027",
       "time_left": "3 months left",
       "location": "Online",
@@ -574,16 +574,16 @@
       ],
       "tile_classes": "hackathon-tile clearfix open mb-5",
       "devpost_id": 31905,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 0
     },
     {
       "title": "Zyrelyx Global AI Hackathon",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Zyrelyx",
       "prize": "$15,000",
-      "participants": "218",
+      "participants": "222",
       "submission_period": "Dec 01 - 07, 2026",
-      "time_left": "6 days left",
+      "time_left": "5 days left",
       "location": "Online",
       "themes": [
         "Machine Learning/AI",
@@ -617,7 +617,7 @@
       "url": "https://hackout-branchout.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "BranchOut!",
       "prize": "$3,000",
-      "participants": "165",
+      "participants": "168",
       "submission_period": "Nov 03, 2026 - Feb 01, 2027",
       "time_left": "2 months left",
       "location": "Online",
@@ -634,10 +634,10 @@
       "title": "2026-2027 Fall ESE Senior Design",
       "url": "https://ese4500f26.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "university of pennsylvania",
-      "prize": "1",
+      "prize": "$0",
       "participants": "129",
       "submission_period": "Sep 22 - Dec 07, 2026",
-      "time_left": "7 days left",
+      "time_left": "6 days left",
       "location": "Amy Gutman Hall",
       "themes": [
         "AR/VR",
@@ -646,7 +646,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix open mb-5",
       "devpost_id": 31484,
-      "cash_prizes_count": 0
+      "cash_prizes_count": 1
     },
     {
       "title": "Inceptrix 3.0",
@@ -665,6 +665,24 @@
       "tile_classes": "hackathon-tile clearfix open mb-5",
       "devpost_id": 32017,
       "cash_prizes_count": 0
+    },
+    {
+      "title": "Twilio Voice AI Hackathon",
+      "url": "https://twilio.devpost.com/?ref_feature=challenge&ref_medium=discover",
+      "organizer": "Twilio",
+      "prize": "$30,000",
+      "participants": "0",
+      "submission_period": "Dec 01, 2026 - Jan 25, 2027",
+      "time_left": "about 2 months left",
+      "location": "Online",
+      "themes": [
+        "Machine Learning/AI",
+        "Communication",
+        "Voice skills"
+      ],
+      "tile_classes": "hackathon-tile clearfix open mb-5",
+      "devpost_id": 31893,
+      "cash_prizes_count": 5
     },
     {
       "title": "STEM For Tomorrow",
@@ -689,9 +707,9 @@
       "url": "https://thanksgiving-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "shrimat koti",
       "prize": "3",
-      "participants": "53",
+      "participants": "54",
       "submission_period": "Nov 27 - Dec 01, 2026",
-      "time_left": "about 6 hours left",
+      "time_left": "about 5 hours left",
       "location": "Online",
       "themes": [
         "Low/No Code",
@@ -743,7 +761,7 @@
       "url": "https://perceive-drawing-challenge.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Perceive",
       "prize": "$50",
-      "participants": "43",
+      "participants": "44",
       "submission_period": "Nov 23 - Dec 20, 2026",
       "time_left": "19 days left",
       "location": "Online",
@@ -761,9 +779,9 @@
       "url": "https://peninsula-innovation-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "bayhacks",
       "prize": "5",
-      "participants": "42",
+      "participants": "43",
       "submission_period": "Nov 10 - Dec 10, 2026",
-      "time_left": "10 days left",
+      "time_left": "9 days left",
       "location": "Online",
       "themes": [
         "Beginner Friendly",
@@ -778,7 +796,7 @@
       "url": "https://unihacks-youth.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "VidOpt LLC",
       "prize": "4",
-      "participants": "36",
+      "participants": "37",
       "submission_period": "Nov 15, 2026 - Jan 25, 2027",
       "time_left": "about 2 months left",
       "location": "Online",
@@ -798,7 +816,7 @@
       "prize": "1",
       "participants": "34",
       "submission_period": "Feb 27 - Dec 25, 2026",
-      "time_left": "about 1 month left",
+      "time_left": "24 days left",
       "location": "Online",
       "themes": [
         "Beginner Friendly"
@@ -830,7 +848,7 @@
       "url": "https://hackrise-26.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Mulearn MBCCET",
       "prize": "₹ 1,000",
-      "participants": "30",
+      "participants": "31",
       "submission_period": "Nov 29, 2026 - Jan 31, 2027",
       "time_left": "2 months left",
       "location": "Online",
@@ -868,7 +886,7 @@
       "prize": "3",
       "participants": "10",
       "submission_period": "Nov 25 - Dec 03, 2026",
-      "time_left": "2 days left",
+      "time_left": "1 day left",
       "location": "Online",
       "themes": [
         "Machine Learning/AI"
@@ -881,7 +899,7 @@
       "title": "Global Open source competition (Elite Coders Winter of Code)",
       "url": "https://ecwoc.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "elite coders",
-      "prize": "$0",
+      "prize": "3",
       "participants": "9",
       "submission_period": "Nov 29 - Dec 31, 2026",
       "time_left": "about 1 month left",
@@ -893,7 +911,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix open mb-5",
       "devpost_id": 32267,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 0
     },
     {
       "title": "Artificiathon 2026",
@@ -936,7 +954,7 @@
       "prize": "$0",
       "participants": "1",
       "submission_period": "Dec 01 - 28, 2026",
-      "time_left": "28 days left",
+      "time_left": "27 days left",
       "location": "Online",
       "themes": [
         "AR/VR",
@@ -952,7 +970,7 @@
       "url": "https://cosmohacks.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Cosmo Hacks",
       "prize": "$147,105",
-      "participants": "1885",
+      "participants": "1889",
       "submission_period": "Dec 19, 2026 - Jan 18, 2027",
       "time_left": "Upcoming",
       "location": "Online",
@@ -970,7 +988,7 @@
       "url": "https://developerweek-2027-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "DevNetwork",
       "prize": "$6,000",
-      "participants": "497",
+      "participants": "499",
       "submission_period": "Jan 25 - Feb 11, 2027",
       "time_left": "Upcoming",
       "location": "Santa Clara Convention Center + Online",
@@ -1024,7 +1042,7 @@
       "url": "https://ryzehacks.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "ryze",
       "prize": "$3,260",
-      "participants": "173",
+      "participants": "174",
       "submission_period": "Dec 10 - 18, 2026",
       "time_left": "Upcoming",
       "location": "Online",
@@ -1041,7 +1059,7 @@
       "title": "BUILD 4 ALL",
       "url": "https://build4all.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "CS4ALL",
-      "prize": "4",
+      "prize": "$0",
       "participants": "159",
       "submission_period": "Dec 05 - 12, 2026",
       "time_left": "Upcoming",
@@ -1053,7 +1071,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix upcoming mb-5",
       "devpost_id": 31297,
-      "cash_prizes_count": 0
+      "cash_prizes_count": 1
     },
     {
       "title": "evensonarisnord",
@@ -1093,7 +1111,7 @@
       "url": "https://frontier26.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "LoveHack",
       "prize": "4",
-      "participants": "134",
+      "participants": "135",
       "submission_period": "Dec 04 - 11, 2026",
       "time_left": "Upcoming",
       "location": "Online",
@@ -1146,8 +1164,8 @@
       "title": "Syntax Hacks 2026",
       "url": "https://syntax-hacks-2026.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Syntax Hacks Team",
-      "prize": "7",
-      "participants": "109",
+      "prize": "$0",
+      "participants": "110",
       "submission_period": "Dec 14, 2026 - Jan 17, 2027",
       "time_left": "Upcoming",
       "location": "Online",
@@ -1156,7 +1174,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix upcoming mb-5",
       "devpost_id": 32103,
-      "cash_prizes_count": 0
+      "cash_prizes_count": 1
     },
     {
       "title": "Brewing Codes 4.0",
@@ -1199,7 +1217,7 @@
       "url": "https://basisglobalhackathon.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "BASIS Independent Silicon Valley",
       "prize": "$10,200",
-      "participants": "81",
+      "participants": "82",
       "submission_period": "Feb 06 - 13, 2027",
       "time_left": "Upcoming",
       "location": "Online",
@@ -1270,7 +1288,7 @@
       "url": "https://machineage.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Paramam",
       "prize": "$10,000",
-      "participants": "61",
+      "participants": "62",
       "submission_period": "Jan 01 - Mar 31, 2027",
       "time_left": "Upcoming",
       "location": "Online",
@@ -1536,7 +1554,7 @@
       "url": "https://women-in-data-2026.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "women in data",
       "prize": "€500",
-      "participants": "23",
+      "participants": "24",
       "submission_period": "Dec 15 - 18, 2026",
       "time_left": "Upcoming",
       "location": "Online",
@@ -1638,6 +1656,24 @@
       "cash_prizes_count": 1
     },
     {
+      "title": "hacks test",
+      "url": "https://youtube-automation-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover",
+      "organizer": "n/a",
+      "prize": "$1",
+      "participants": "16",
+      "submission_period": "Sep 09 - Dec 10, 2027",
+      "time_left": "Upcoming",
+      "location": "Vancouver, Canada",
+      "themes": [
+        "Beginner Friendly",
+        "Open Ended",
+        "Web"
+      ],
+      "tile_classes": "hackathon-tile clearfix upcoming mb-5",
+      "devpost_id": 30885,
+      "cash_prizes_count": 1
+    },
+    {
       "title": "CodeTheCure Winter Hackathon",
       "url": "https://codethecure-winter-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "CodeTheCure",
@@ -1654,24 +1690,6 @@
       "tile_classes": "hackathon-tile clearfix upcoming mb-5",
       "devpost_id": 32062,
       "cash_prizes_count": 0
-    },
-    {
-      "title": "hacks test",
-      "url": "https://youtube-automation-hackathon.devpost.com/?ref_feature=challenge&ref_medium=discover",
-      "organizer": "n/a",
-      "prize": "$1",
-      "participants": "15",
-      "submission_period": "Sep 09 - Dec 10, 2027",
-      "time_left": "Upcoming",
-      "location": "Vancouver, Canada",
-      "themes": [
-        "Beginner Friendly",
-        "Open Ended",
-        "Web"
-      ],
-      "tile_classes": "hackathon-tile clearfix upcoming mb-5",
-      "devpost_id": 30885,
-      "cash_prizes_count": 1
     },
     {
       "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
@@ -1905,6 +1923,22 @@
       "cash_prizes_count": 1
     },
     {
+      "title": "VisionHacks",
+      "url": "https://visionhacks.devpost.com/?ref_feature=challenge&ref_medium=discover",
+      "organizer": "Inference Labs",
+      "prize": "$CAD 3,000",
+      "participants": "6",
+      "submission_period": "Dec 05, 2026",
+      "time_left": "Upcoming",
+      "location": "Oakville, Canada",
+      "themes": [
+        "Machine Learning/AI"
+      ],
+      "tile_classes": "hackathon-tile clearfix upcoming mb-5",
+      "devpost_id": 32102,
+      "cash_prizes_count": 1
+    },
+    {
       "title": "Revolution",
       "url": "https://revolution-mty2026.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Hack Club Monterrey and High Coders MTY",
@@ -1955,22 +1989,6 @@
       "tile_classes": "hackathon-tile clearfix upcoming mb-5",
       "devpost_id": 30263,
       "cash_prizes_count": 0
-    },
-    {
-      "title": "VisionHacks",
-      "url": "https://visionhacks.devpost.com/?ref_feature=challenge&ref_medium=discover",
-      "organizer": "Inference Labs",
-      "prize": "$CAD 3,000",
-      "participants": "5",
-      "submission_period": "Dec 05, 2026",
-      "time_left": "Upcoming",
-      "location": "Oakville, Canada",
-      "themes": [
-        "Machine Learning/AI"
-      ],
-      "tile_classes": "hackathon-tile clearfix upcoming mb-5",
-      "devpost_id": 32102,
-      "cash_prizes_count": 1
     },
     {
       "title": "Arioron Think 2026",
@@ -2045,6 +2063,24 @@
       "cash_prizes_count": 1
     },
     {
+      "title": "JanHacks™ 2027",
+      "url": "https://janhacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover",
+      "organizer": "JanHacks",
+      "prize": "11",
+      "participants": "5",
+      "submission_period": "Jan 01 - Mar 01, 2027",
+      "time_left": "Upcoming",
+      "location": "Online",
+      "themes": [
+        "Beginner Friendly",
+        "Design",
+        "Open Ended"
+      ],
+      "tile_classes": "hackathon-tile clearfix upcoming mb-5",
+      "devpost_id": 32209,
+      "cash_prizes_count": 0
+    },
+    {
       "title": "checkpoint journeys — hanoi",
       "url": "https://checkpoint-journeys-hanoi.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Checkpoint",
@@ -2114,24 +2150,6 @@
       ],
       "tile_classes": "hackathon-tile clearfix upcoming mb-5",
       "devpost_id": 31181,
-      "cash_prizes_count": 0
-    },
-    {
-      "title": "JanHacks™ 2027",
-      "url": "https://janhacks-2027.devpost.com/?ref_feature=challenge&ref_medium=discover",
-      "organizer": "JanHacks",
-      "prize": "11",
-      "participants": "4",
-      "submission_period": "Jan 01 - Mar 01, 2027",
-      "time_left": "Upcoming",
-      "location": "Online",
-      "themes": [
-        "Beginner Friendly",
-        "Design",
-        "Open Ended"
-      ],
-      "tile_classes": "hackathon-tile clearfix upcoming mb-5",
-      "devpost_id": 32209,
       "cash_prizes_count": 0
     },
     {
@@ -2454,7 +2472,7 @@
       "title": "Circuitbreak 2026: Software Hackathon",
       "url": "https://circuitbreak-2026.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "GEAR Club",
-      "prize": "$0",
+      "prize": "1",
       "participants": "0",
       "submission_period": "Dec 08, 2026",
       "time_left": "Upcoming",
@@ -2466,7 +2484,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix upcoming mb-5",
       "devpost_id": 32276,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 0
     },
     {
       "title": "Westlake_Chaparrals_Hack",
@@ -2503,6 +2521,24 @@
       "tile_classes": "hackathon-tile clearfix upcoming mb-5",
       "devpost_id": 32279,
       "cash_prizes_count": 1
+    },
+    {
+      "title": "Columbia DevFest 2027",
+      "url": "https://columbia-devfest-2027.devpost.com/?ref_feature=challenge&ref_medium=discover",
+      "organizer": "Application Development Initiative (ADI)",
+      "prize": "1",
+      "participants": "0",
+      "submission_period": "Feb 06 - 07, 2027",
+      "time_left": "Upcoming",
+      "location": "Columbia University",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Productivity"
+      ],
+      "tile_classes": "hackathon-tile clearfix upcoming mb-5",
+      "devpost_id": 32293,
+      "cash_prizes_count": 0
     },
     {
       "title": "LancerHacks X",
@@ -2544,7 +2580,7 @@
       "title": "HackUNCP 2027",
       "url": "https://hackuncp-2027.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "AI@UNCP",
-      "prize": "1",
+      "prize": "$0",
       "participants": "0",
       "submission_period": "Mar 20 - 21, 2027",
       "time_left": "Upcoming",
@@ -2555,7 +2591,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix upcoming mb-5",
       "devpost_id": 32229,
-      "cash_prizes_count": 0
+      "cash_prizes_count": 1
     },
     {
       "title": "Build305",
@@ -2579,7 +2615,7 @@
       "title": "Global AI Builder’s Challenge",
       "url": "https://global-ai-builders-challenge.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Refactor The World",
-      "prize": "$0",
+      "prize": "34",
       "participants": "637",
       "submission_period": "Nov 21 - 28, 2026",
       "time_left": "Ended",
@@ -2589,7 +2625,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix ended mb-5",
       "devpost_id": 31826,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 0
     },
     {
       "title": "OBSCURA: Satellite AI Research Challenge",
@@ -2750,7 +2786,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix ended mb-5",
       "devpost_id": 31808,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 6
     },
     {
       "title": "OpenCV AI Competition 2026, powered by AWS",
@@ -2786,7 +2822,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix ended mb-5",
       "devpost_id": 31552,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 4
     },
     {
       "title": "MLAI Hackathon 2026",
@@ -3040,7 +3076,7 @@
       "title": "STEMergent Hacks 2026",
       "url": "https://stemergent-hacks.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "STEMergent",
-      "prize": "$0",
+      "prize": "4",
       "participants": "420",
       "submission_period": "Oct 31 - Nov 15, 2026",
       "time_left": "Ended",
@@ -3052,7 +3088,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix ended mb-5",
       "devpost_id": 31187,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 0
     },
     {
       "title": "Prism Build Challenge",
@@ -3184,7 +3220,7 @@
       "title": "Hack Western 13",
       "url": "https://hack-western-13.devpost.com/?ref_feature=challenge&ref_medium=discover",
       "organizer": "Hack Western",
-      "prize": "$CAD 0",
+      "prize": "23",
       "participants": "300",
       "submission_period": "Nov 20 - 22, 2026",
       "time_left": "Ended",
@@ -3195,7 +3231,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix ended mb-5",
       "devpost_id": 31536,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 0
     },
     {
       "title": "Herhack",
@@ -3605,7 +3641,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix ended mb-5",
       "devpost_id": 31883,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 3
     },
     {
       "title": "Datathon PolyFinances BNC x AWS",
@@ -4452,7 +4488,7 @@
       ],
       "tile_classes": "hackathon-tile clearfix ended mb-5",
       "devpost_id": 31719,
-      "cash_prizes_count": 1
+      "cash_prizes_count": 3
     },
     {
       "title": "Bharat Innovation Challenge 2.0",
@@ -5689,44 +5725,8 @@
         "Beginner Friendly",
         "Gaming"
       ],
-      "tile_classes": "hackathon-tile clearfix ended mb-5",
+      "tile_classes": "hackathon-tile clearfix ended hover mb-5",
       "devpost_id": 31636,
-      "cash_prizes_count": 0
-    },
-    {
-      "title": "YCP Hacks 2026",
-      "url": "https://ycp-hacks-2026.devpost.com/?ref_feature=challenge&ref_medium=discover",
-      "organizer": "MHL",
-      "prize": "16",
-      "participants": "52",
-      "submission_period": "Nov 07 - 08, 2026",
-      "time_left": "Ended",
-      "location": "William Business Center",
-      "themes": [
-        "Beginner Friendly",
-        "Gaming",
-        "Open Ended"
-      ],
-      "tile_classes": "hackathon-tile clearfix ended mb-5",
-      "devpost_id": 32037,
-      "cash_prizes_count": 0
-    },
-    {
-      "title": "Women's Hack Night",
-      "url": "https://women-s-hack-night.devpost.com/?ref_feature=challenge&ref_medium=discover",
-      "organizer": "Cal Hacks",
-      "prize": "1",
-      "participants": "52",
-      "submission_period": "Oct 02, 2026",
-      "time_left": "Ended",
-      "location": "Unversity of California, Berkeley",
-      "themes": [
-        "Beginner Friendly",
-        "Education",
-        "Web"
-      ],
-      "tile_classes": "hackathon-tile clearfix ended mb-5",
-      "devpost_id": 31588,
       "cash_prizes_count": 0
     }
   ]
