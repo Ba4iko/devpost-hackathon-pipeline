@@ -1,0 +1,19 @@
+# One container: Airflow "standalone" (webserver + scheduler + SQLite metadata DB)
+# Start:  docker compose up --build        UI: http://localhost:8080
+services:
+  airflow:
+    build: .
+    container_name: devpost_airflow
+    command: standalone
+    user: "${AIRFLOW_UID:-50000}:0"
+    ports:
+      - "8080:8080"
+    shm_size: "1gb"                 # Chromium needs more shared memory than Docker's 64 MB default
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/project
+      AIRFLOW__CORE__DAGBAG_IMPORT_TIMEOUT: "60"
+      PROJECT_DIR: /opt/airflow/project
+    volumes:
+      - ./:/opt/airflow/project          # our code; data/output.db is written back to this folder
+      - ./airflow_logs:/opt/airflow/logs # task logs are visible on your PC (proof of the run)

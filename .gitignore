@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.env
+# Airflow internal files (created by "airflow standalone")
+airflow.db
+airflow.cfg
+webserver_config.py
+standalone_admin_password.txt
+# NOTE: data/ and airflow_logs/ are NOT ignored — the assignment wants the
+# dataset and the logs of a successful run inside the repository.

@@ -1,0 +1,7 @@
+# Pipeline (run locally:  pip install -r requirements.txt  &&  playwright install chromium)
+playwright>=1.45
+pandas>=2.0
+pytest>=7.0
+
+# Apache Airflow is NOT installed with pip on Windows — it runs in Docker (see README).
+# The Docker image (Dockerfile) uses apache/airflow:2.10.5 and adds playwright.
